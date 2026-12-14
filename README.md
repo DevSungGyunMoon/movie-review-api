@@ -1,7 +1,7 @@
 # 🎬 MovieReview API
 
-[![CI](https://github.com/QDCore/movie-review-api/actions/workflows/ci.yml/badge.svg)](https://github.com/QDCore/movie-review-api/actions/workflows/ci.yml)
-[![CD](https://github.com/QDCore/movie-review-api/actions/workflows/cd.yml/badge.svg)](https://github.com/QDCore/movie-review-api/actions/workflows/cd.yml)
+[![CI](https://github.com/DevSungGyunMoon/movie-review-api/actions/workflows/ci.yml/badge.svg)](https://github.com/DevSungGyunMoon/movie-review-api/actions/workflows/ci.yml)
+[![CD](https://github.com/DevSungGyunMoon/movie-review-api/actions/workflows/cd.yml/badge.svg)](https://github.com/DevSungGyunMoon/movie-review-api/actions/workflows/cd.yml)
 
 TMDB 영화 정보를 가져와 캐싱하고, 회원이 영화별로 리뷰·평점을 남기는 커뮤니티 백엔드 API.
 
